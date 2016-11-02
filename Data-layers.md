@@ -16,11 +16,12 @@ Parameters assumed:
 ## Accessibility
 ### Wheelchair
 Any object (point, line, polygon) with tag - `wheelchair`
-`yes` — accessible by wheelchair
-`limited` — limited access
-`no` — not accessible
+`yes` — accessible by wheelchair  
+`limited` — limited access  
+`no` — not accessible  
 
 ### Steps
-`highway` = `steps`
+`highway` = `steps`  
+`highway` = `steps` + `ramp` = `yes` — steps with ramps (limited access for strollers and wheelchairs)
 
 
