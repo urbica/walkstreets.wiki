@@ -51,7 +51,7 @@ create table tematic.wheelchair_polygon as
 	FROM public.planet_osm_polygon where  
 	tags->'wheelchair' is not null
 
-	create table tematic.wheelchair_polygon as 
+	create table tematic.wheelchair_point as 
 	SELECT 
 	osm_id, 
 	z_order, 
@@ -62,7 +62,7 @@ create table tematic.wheelchair_polygon as
 	tags -> 'tourism'::text as tourism,
 	tags -> 'wheelchair'::text as wheelchair,
 	way
-	FROM public.planet_osm_polygon where  
+	FROM public.planet_osm_point where  
 	tags->'wheelchair' is not null
 
 
